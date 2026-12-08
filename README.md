@@ -1,2 +1,2 @@
-# expense-tracker
-"My First BS IT project:an expense tracker app"
+# Expense Tracker
+A simple app to track daily expenses.Built as my BS IT Semester 1 project.
